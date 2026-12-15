@@ -1,0 +1,74 @@
+{
+  "ads_enabled": true,
+  "premium_enabled": false,
+  "servers": [
+    {
+      "id": "de-fra-1",
+      "country": "Germany",
+      "country_code": "DE",
+      "city": "Frankfurt",
+      "host": "92.5.24.239",
+      "port": 51820,
+      "api_port": 8080,
+      "public_key": "DGHhsjTBthGgq7gjy7CEq1QgREG2ZXxWeMzndPW2GyU=",
+      "vless": {
+        "port": 443,
+        "uuid": "c89e3bcf-da81-4aa0-bbd7-907d9a955ede",
+        "public_key": "WcAuiku14VX3u9Sq5uX3B_wtfhg0wZGcZ3YaEj3bEmE",
+        "short_id": "1f0b4e3a34f5257c",
+        "sni": "www.microsoft.com"
+      }
+    },
+    {
+      "id": "fi-hel-1",
+      "country": "Finland",
+      "country_code": "FI",
+      "city": "Helsinki",
+      "host": "5.222.84.83",
+      "port": 51820,
+      "api_port": 8080,
+      "public_key": "eeh0eyfuHWri3R3WjP/xIug7wes7o5+qoUlpdzJcZnA=",
+      "vless": {
+        "port": 443,
+        "uuid": "a8aad9c2-4e11-4b9b-8e05-863b9caa38e4",
+        "public_key": "F2WLQ6vvXQzNo4pyHMwWIfVfqS6GTH83EME30_iHxBI",
+        "short_id": "e8b42335b70451c0",
+        "sni": "www.microsoft.com"
+      }
+    },
+    {
+      "id": "nl-ams-1",
+      "country": "Netherlands",
+      "country_code": "NL",
+      "city": "Amsterdam",
+      "host": "185.92.220.73",
+      "port": 51820,
+      "api_port": 8080,
+      "public_key": "BGsckrIQ4ajVrGS/GHP65JNCOcXtt3U2TZs8llcauDs=",
+      "vless": {
+        "port": 443,
+        "uuid": "a5c9f197-0c88-42c9-91db-c7312bfee81b",
+        "public_key": "kTCbfK5knix6L1EkNEp1TTNnzh7RHEl-jNII6K8MPnA",
+        "short_id": "08c830e465f35c6f",
+        "sni": "www.microsoft.com"
+      }
+    },
+    {
+      "id": "us-nyc-1",
+      "country": "United States",
+      "country_code": "US",
+      "city": "New York",
+      "host": "64.176.197.167",
+      "port": 51820,
+      "api_port": 8080,
+      "public_key": "f58dTHE0RyRbBgL4PFISrXIkacHoECWeW0DEQPi/Kjk=",
+      "vless": {
+        "port": 443,
+        "uuid": "0f23a38c-7451-400e-9716-23765095eca4",
+        "public_key": "A1f-pik2pM3_7_bI5hIHwdTBNf6iTF9GTwlBxsIIxgs",
+        "short_id": "97d006a788151a63",
+        "sni": "www.microsoft.com"
+      }
+    }
+  ]
+}
