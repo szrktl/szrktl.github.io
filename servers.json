@@ -1,5 +1,6 @@
 {
   "ads_enabled": true,
+  "admob_banner_id": "ca-app-pub-4756429763070393/6502687258",
   "premium_enabled": false,
   "servers": [
     {
